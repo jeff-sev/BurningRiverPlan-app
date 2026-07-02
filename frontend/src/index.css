@@ -1,0 +1,337 @@
+:root {
+  color-scheme: dark;
+  font: 15px/1.5 system-ui, "Segoe UI", Roboto, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0d1117;
+  color: #e5e7eb;
+}
+
+#root {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.app-shell {
+  padding: 16px;
+}
+
+.error-shell {
+  color: #f87171;
+  padding: 32px 16px;
+}
+
+.notice {
+  background: #14532d;
+  color: #dcfce7;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.hero {
+  background: linear-gradient(135deg, #1c0a00 0%, #0d1117 60%);
+  border-bottom: 1px solid #1f2937;
+  padding: 20px 16px 16px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  color: #f97316;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.hero-title {
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1.1;
+  margin: 4px 0;
+  color: #f9fafb;
+}
+
+.hero-subtitle {
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+.week-selector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.week-pill {
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  color: #9ca3af;
+  background: #161b22;
+  border: 1px solid #1f2937;
+  border-radius: 999px;
+  padding: 6px 14px;
+  cursor: pointer;
+}
+
+.week-pill--active {
+  color: #0d1117;
+  background: #f97316;
+  border-color: #f97316;
+}
+
+.week-card,
+.rules-card,
+.strava-card {
+  background: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 12px 0;
+}
+
+.week-card-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.week-card-title {
+  font-size: 20px;
+  font-weight: 800;
+  color: #f9fafb;
+}
+
+.week-card-dates {
+  font-size: 12px;
+  color: #9ca3af;
+  margin-top: 2px;
+}
+
+.week-card-miles {
+  text-align: right;
+}
+
+.week-card-miles-label {
+  font-size: 11px;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.week-card-miles-value {
+  font-size: 16px;
+  font-weight: 800;
+  color: #f97316;
+}
+
+.focus-box {
+  font-size: 13px;
+  color: #d1d5db;
+  background: #1f2937;
+  border-radius: 8px;
+  padding: 10px 12px;
+  line-height: 1.5;
+  border-left: 3px solid #f97316;
+  margin-top: 10px;
+  text-align: left;
+}
+
+.day-card {
+  background: #161b22;
+  border: 1px solid #1f2937;
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin-bottom: 8px;
+  text-align: left;
+}
+
+.day-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.day-date {
+  font-size: 10px;
+  font-weight: 700;
+  color: #6b7280;
+  letter-spacing: 0.08em;
+  min-width: 58px;
+}
+
+.badge {
+  font-size: 9px;
+  font-weight: 700;
+  border-radius: 4px;
+  padding: 3px 7px;
+  letter-spacing: 0.08em;
+  min-width: 78px;
+  text-align: center;
+}
+
+.day-label {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 700;
+  color: #f9fafb;
+}
+
+.day-miles {
+  font-size: 13px;
+  font-weight: 800;
+  min-width: 50px;
+  text-align: right;
+}
+
+.detail {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #374151;
+  font-size: 13px;
+  color: #d1d5db;
+  line-height: 1.6;
+}
+
+.rule-title {
+  font-weight: 800;
+  color: #f9fafb;
+}
+
+.rule-text {
+  color: #9ca3af;
+}
+
+.rules-card p {
+  margin: 0 0 6px;
+  text-align: left;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  padding: 0 4px;
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #9ca3af;
+  font-size: 11px;
+}
+
+.legend-swatch {
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  display: inline-block;
+}
+
+.strava-card {
+  text-align: left;
+}
+
+.strava-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.strava-connect-btn {
+  display: inline-block;
+  margin-top: 10px;
+  background: #fc4c02;
+  color: #fff;
+  font-weight: 700;
+  font-size: 13px;
+  text-decoration: none;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+.link-btn {
+  font: inherit;
+  font-size: 12px;
+  color: #9ca3af;
+  background: none;
+  border: none;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 0;
+}
+
+.strava-error {
+  color: #f87171;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.compare-list {
+  margin-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.compare-row-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #d1d5db;
+  margin-bottom: 6px;
+  gap: 8px;
+}
+
+.compare-over {
+  color: #34d399;
+  font-weight: 700;
+}
+
+.compare-track {
+  position: relative;
+  height: 10px;
+  background: #1f2937;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.compare-planned {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  background: rgba(249, 115, 22, 0.35);
+}
+
+.compare-actual {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  background: #f97316;
+  border-radius: 999px 0 0 999px;
+}
+
+.compare-actual--over {
+  background: #34d399;
+}
+
+.compare-meta {
+  font-size: 11px;
+  color: #6b7280;
+  margin-top: 4px;
+}
