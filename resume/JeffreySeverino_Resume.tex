@@ -1,0 +1,190 @@
+%-------------------------
+% Jeffrey Severino - Resume
+% Based on the widely-used "Jake's Resume" LaTeX template structure.
+% Compile with pdflatex.
+%-------------------------
+
+\documentclass[letterpaper,10.5pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.6in}
+\addtolength{\textwidth}{1.2in}
+\addtolength{\topmargin}{-0.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-8pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-7pt}]
+
+% Ensure PDF is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-4pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSkillHeading}[2]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{\small #1} & \small #2 \\
+    \end{tabular*}\vspace{-8pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.18in, label=\textbullet]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Jeffrey Severino} \\ \vspace{4pt}
+    \small Cleveland, OH 44115 $|$ 347-267-5999 $|$
+    \href{mailto:jeffrey.severino@outlook.com}{\underline{jeffrey.severino@outlook.com}}
+\end{center}
+
+%-----------PROFESSIONAL SUMMARY-----------
+\section{Professional Summary}
+\small{
+Mechanical and aerospace engineer with a strong analytical foundation in gas dynamics, compressible flow, and thermal-fluid systems, paired with hands-on experience building computational nozzle-flow and multiphysics models validated against experimental data. Spent roughly two years developing COMSOL nozzle models under a NASA-funded research grant, followed by CFD-driven acoustic prediction, verification, and validation work at NASA Glenn Research Center. Proficient in COMSOL Multiphysics, CFD data processing, numerical methods, and simulation verification and validation using Python, FORTRAN, and MATLAB.
+}
+
+%-----------CORE COMPETENCIES-----------
+\section{Core Competencies}
+ \begin{itemize}[leftmargin=0.0in, label={}]
+    \small{\item{
+     \textbf{Fluids \& Thermal:} Gas Dynamics, Compressible Flow, Thermal-Fluid Analysis, Heat Transfer \\
+     \textbf{Modeling \& Simulation:} Nozzle Flow \& Multiphysics Modeling (COMSOL), CFD Data Processing, Finite Element Analysis \\
+     \textbf{Methods:} Verification \& Validation, Convergence \& Boundary-Condition Studies, Numerical Methods, Automation Workflows \\
+     \textbf{Programming:} Python, FORTRAN, MATLAB, C++, Bash, Julia, LaTeX
+    }}
+ \end{itemize}
+
+%-----------EXPERIENCE-----------
+\section{Professional Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Aerospace Engineer, Flight Vehicle Acoustics}{May 2024 -- Apr 2026}
+      {NASA Glenn Research Center}{Cleveland, OH}
+      \resumeItemListStart
+        \resumeItem{Built automated geometry-extraction and input-deck generation workflows from Plot3D CFD datasets, translating flow-field solutions into standardized inputs for integrated aeroacoustic simulation.}
+        \resumeItem{Developed data-processing and validation pipelines converting CFD and experimental datasets into standardized formats, reducing manual processing time and improving repeatability.}
+        \resumeItem{Performed system-level modeling, verification, and validation for propulsion-related acoustic systems, quantifying agreement between simulation predictions and experimental measurements.}
+        \resumeItem{Investigated root causes of prediction discrepancies and implemented improvements to computational processing and validation methodologies for fan and turbomachinery models.}
+        \resumeItem{Refactored and modernized legacy FORTRAN and Python codebases to improve automation, maintainability, and usability across research applications.}
+        \resumeItem{Published \textit{Verification Framework for Acoustic Mode Predictions in Ducted Swirling Flows} and presented at the AIAA SciTech 2026 conference.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Aeroacoustics / Nozzle Modeling Research Assistant}{Jan 2018 -- May 2019}
+      {NASA CT Space Grant Consortium}{West Hartford, CT}
+      \resumeItemListStart
+        \resumeItem{Developed COMSOL Multiphysics models of dual-stream nozzle geometries to characterize flow-driven acoustic pressure fields and identify dominant noise sources.}
+        \resumeItem{Validated simulation results against experimental datasets, improving model fidelity through iterative comparison and boundary-condition studies.}
+        \resumeItem{Contributed technical content to a COMSOL webinar and academic presentations.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Graduate Research Assistant, Computational Aeroacoustics Group}{Jan 2020 -- May 2024}
+      {University of Toledo}{Ottawa Hills, OH}
+      \resumeItemListStart
+        \resumeItem{Validated and improved numerical prediction tools through convergence studies, boundary-condition testing, and comparison against theoretical and experimental data.}
+        \resumeItem{Investigated numerical integration schemes, filtering techniques, and spatial differencing methods to improve simulation accuracy and reliability.}
+        \resumeItem{Built experience in CFD, numerical methods, and scientific computing workflows on multidisciplinary aerospace research projects.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Acoustic Absorber Design \& Test Intern (I \& II)}{Summers 2018 \& 2019}
+      {NASA Glenn Research Center}{Cleveland, OH}
+      \resumeItemListStart
+        \resumeItem{Designed, fabricated, and experimentally tested novel acoustic absorber geometries using SolidWorks and additive manufacturing; validated against theoretical predictions via impedance-tube testing.}
+        \resumeItem{Conducted root-cause analysis of discrepancies between measured and modeled behavior; awarded Best Overall Solution in the NASA Glenn Internship Student Design Challenge.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Toledo}{May 2024}
+      {M.S., Mechanical Engineering}{Ottawa Hills, OH}
+      \resumeItemListStart
+        \resumeItem{Focus: Computational and Experimental Thermal Science \quad $|$ \quad GPA 3.30}
+        \resumeItem{Relevant Graduate Coursework: Gas Dynamics, Finite Element Analysis, Turbomachinery Noise Control, Vibrations with Applications II, Mechatronics}
+      \resumeItemListEnd
+    \resumeSubheading
+      {University of Hartford}{May 2019}
+      {B.S., Mechanical Engineering}{Hartford, CT}
+      \resumeItemListStart
+        \resumeItem{Concentrations in Acoustics and Computation; Minor in Mathematics \quad $|$ \quad Cum Laude, GPA 3.47}
+        \resumeItem{Relevant Undergraduate Coursework: Thermal \& Mechanical System Design, Fluid Mechanics / Heat Transfer Laboratory, Machine Design, Computer-Aided Design and Analysis}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.0in, label={}]
+    \small{\item{
+     \textbf{Simulation Software:} COMSOL Multiphysics, ANSYS, SolidWorks \\
+     \textbf{Engineering \& Analysis:} Gas Dynamics, CFD Post-Processing, Thermal-Fluid Analysis, System Modeling, Verification \& Validation, Root-Cause Analysis, Automation Workflows, Technical Documentation \\
+     \textbf{Programming:} Python, FORTRAN, MATLAB, C++, Bash, Julia, LaTeX, HTML \\
+     \textbf{Hardware \& Laboratory:} Impedance Tube Testing, Additive Manufacturing / 3D Printing, Data Acquisition, Acoustic Instrumentation \\
+     \textbf{Affiliation:} American Institute of Aeronautics and Astronautics (AIAA)
+    }}
+ \end{itemize}
+
+\end{document}
